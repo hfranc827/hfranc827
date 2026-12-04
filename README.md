@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/hero.gif" alt="Animated pixel-art developer workspace with a softly glowing monitor and drifting winter particles" width="100%" />
+<img src="./assets/header.gif" alt="Animated pixel-art developer workspace with a softly glowing monitor and drifting winter particles" width="100%" />
 
 <br />
 
