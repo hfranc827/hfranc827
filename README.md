@@ -23,19 +23,26 @@
 
 </div>
 
----
+
+<br /><br /><br />
 
 <a id="about-me"></a>
 
-<img align="left" src="./assets/side-characters.gif" alt="Anime character and a festive cat with subtle animated snow" width="30%" />
+<img
+  align="left"
+  src="./assets/kenkankei_cmp.png"
+  alt="Anime character"
+  width="220"
+  hspace="25"
+/>
 
-## 🌙 About Me
+**🌙 About Me**
 
 Hi, I'm **hfranc827** 👋
 
 I'm a student who enjoys learning, experimenting, and turning ideas into projects. This profile is my little corner to share what I'm building and what I'm learning along the way.
 
-**A few things about this space:**
+**✨ A few things about this space:**
 
 - 💻 Projects, practice, and experiments
 - 🌱 Continuous learning and steady progress
