@@ -48,23 +48,27 @@ I'm a student who enjoys learning, experimenting, and turning ideas into project
 
 <a id="github-activity"></a>
 
-## 📊 GitHub Activity
 
-<div align="center">
+## 📈 GitHub Stats
 
-<a href="https://github.com/hfranc827">
-  <img src="https://streak-stats.demolab.com?user=hfranc827&hide_border=true&background=0D1117&ring=58A6FF&fire=BC8CFF&currStreakLabel=58A6FF&sideLabels=C9D1D9&currStreakNum=E6EDF3&sideNums=E6EDF3&dates=8B949E" alt="GitHub contribution streak for hfranc827" height="175" />
-</a>
-
-<br />
-
-<a href="https://github.com/hfranc827">View my GitHub contribution activity</a>
-
-<br /><br />
-
-<sub>The previous GitHub Readme Stats endpoint was returning an error, so this README does not depend on that card. External statistic services can occasionally be unavailable.</sub>
-
-</div>
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <img src="https://github-readme-stats-five-theta-36.vercel.app/api?username=hfranc827&show_icons=true&bg_color=000000&title_color=3B82F6&text_color=FFFFFF&icon_color=38BDF8&border_color=22D3EE&hide_border=false" />
+    </td>
+    <td width="50%" align="center">
+      <img src="https://github-readme-stats-five-theta-36.vercel.app/api/top-langs/?username=hfranc827&layout=compact&bg_color=000000&title_color=3B82F6&text_color=FFFFFF&icon_color=38BDF8&border_color=22D3EE&hide_border=false" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <img src="https://github-readme-streak-stats-eight.vercel.app?user=hfranc827&background=000000&border=22D3EE&stroke=172554&ring=3B82F6&fire=38BDF8&currStreakNum=FFFFFF&sideNums=38BDF8&currStreakLabel=3B82F6&sideLabels=38BDF8&dates=FFFFFF" />
+    </td>
+    <td width="50%" align="center">
+      <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=hfranc827&theme=github_dark" width="100%" alt="GitHub Profile Summary" />
+    </td>
+  </tr>
+</table>
 
 ---
 
