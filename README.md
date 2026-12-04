@@ -117,7 +117,7 @@ Explore my projects, practice, and experiments on GitHub.
 
 <div align="center">
 
-<img src="./assets/footer.png" alt="A softly blended, snowy winter landscape with warm lights" width="100%" />
+<img src="./assets/brand.gif" width="100%" alt="Animated Winter Pixel Art Footer" />
 
 <br />
 
