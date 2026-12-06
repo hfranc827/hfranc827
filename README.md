@@ -27,30 +27,41 @@
 <br /><br /><br />
 
 
+
 <a id="about-me"></a>
 
-<img
-  align="left"
-  src="./assets/kenkankei_cmp.png"
-  alt="Anime character"
-  width="220"
-  hspace="25"
-/>
+<table>
+  <tr>
+    <td width="40%" align="center" valign="middle">
+      <img src="./assets/about-me.gif" width="480" alt="Anime GIF 1" />
+      <br /><br />
+      <img src="./assets/anime-banner.gif" width="480" alt="Anime GIF 2" />
+    </td>
+    <td width="60%" valign="middle">
 
-**🌙 About Me**
+<h3>🌙 About Me</h3>
 
-Hi, I'm **hfranc827** 👋
+<p>Hi, I'm <strong>hfranc827</strong> 👋</p>
 
+<p>
 I'm a student who enjoys learning, experimenting, and turning ideas into projects. This profile is my little corner to share what I'm building and what I'm learning along the way.
+</p>
 
-**✨ A few things about this space:**
+<p><strong>✨ A few things about this space:</strong></p>
 
-- 💻 Projects, practice, and experiments
-- 🌱 Continuous learning and steady progress
-- 🎨 Creative ideas, technology, and a little pixel-art atmosphere
-- ☕ Building one step at a time
+<ul>
+  <li>💻 Projects, practice, and experiments</li>
+  <li>🌱 Continuous learning and steady progress</li>
+  <li>🎨 Creative ideas, technology, and a little pixel-art atmosphere</li>
+  <li>☕ Building one step at a time</li>
+</ul>
 
-<br clear="left" />
+    </td>
+  </tr>
+</table>
+
+<br />
+
 
 
 ---
