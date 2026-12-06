@@ -56,8 +56,7 @@ I'm a student who enjoys learning, experimenting, and turning ideas into project
   <li>☕ Building one step at a time</li>
 </ul>
 
-    </td>
-  </tr>
+    
 </table>
 
 <br />
