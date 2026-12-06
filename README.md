@@ -26,6 +26,7 @@
 
 <br /><br /><br />
 
+
 <a id="about-me"></a>
 
 <img
@@ -50,6 +51,7 @@ I'm a student who enjoys learning, experimenting, and turning ideas into project
 - ☕ Building one step at a time
 
 <br clear="left" />
+
 
 ---
 
