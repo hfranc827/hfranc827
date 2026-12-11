@@ -1,4 +1,3 @@
-
 <div align="center">
 
 <img src="./assets/header.gif" alt="Animated pixel-art developer workspace with a softly glowing monitor and drifting winter particles" width="100%" />
@@ -131,7 +130,7 @@ Explore my projects, practice, and experiments on GitHub.
 
 <div align="center">
 
-<img src="./assets/christmas-code-tree-natal-v2.svg" alt="Animated Christmas code tree - git push origin natal" width="520" />
+<img src="./assets/ArbolNavide%C3%B1o.gif" alt="Animated Christmas code tree - git push origin natal" width="520" />
 
 </div>
 
